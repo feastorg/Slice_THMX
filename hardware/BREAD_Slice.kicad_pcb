@@ -37147,7 +37147,7 @@
 			(justify bottom)
 		)
 	)
-	(gr_text "BREAD Slice\nPrecision \nThermocupl.\nSLC_THMX\nR3 04-2025"
+	(gr_text "BREAD Slice\nThermocouple\nMultiplexer\nSLC_THMX\nG3 r1 12-2026"
 		(at 61.71 144.32 270)
 		(layer "F.SilkS")
 		(uuid "5abfd3cf-8b82-409d-b0dd-ab0b45a460bd")
