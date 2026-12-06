@@ -2552,7 +2552,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "WS2812B_5050_1"
+		(symbol "KMLib_IC_Digital:WS2812B_4020_RGB_LED"
 			(pin_names
 				(offset 0.254)
 			)
@@ -2562,28 +2562,26 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "D"
-				(at 5.08 5.715 0)
+				(at 7.874 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right bottom)
 				)
 			)
-			(property "Value" "WS2812B_5050"
-				(at 1.27 -5.715 0)
+			(property "Value" "WS2812B_4020_RGB_LED"
+				(at 9.906 -6.604 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
-			(property "Footprint" "SparkFun-LED:WS2812-5050-4pin"
+			(property "Footprint" "KMLib_IC_SMD:WS2812B-4020"
 				(at -16.51 -8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2595,7 +2593,7 @@
 					(justify left top)
 				)
 			)
-			(property "Datasheet" "https://cdn.sparkfun.com/datasheets/BreakoutBoards/WS2812B.pdf"
+			(property "Datasheet" "https://www.lcsc.com/product-detail/C965557.html"
 				(at -33.02 -10.795 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2607,7 +2605,7 @@
 					(justify left top)
 				)
 			)
-			(property "Description" "RGB LED with integrated controller"
+			(property "Description" "Worldsemi WS2812B-4020 side-emitting RGB LED with integrated controller, 4.0 x 2.0 mm, one-wire 800 kbit/s GRB, VDD 3.7 to 5.3 V"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2618,18 +2616,7 @@
 					)
 				)
 			)
-			(property "PROD_ID" "DIO-12503"
-				(at 0 -13.97 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "SparkFun RGB LED NeoPixel addressable WS2812 APA102"
+			(property "ki_keywords" "RGB LED NeoPixel addressable WS2812B-4020 side-emitting side-view"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2640,7 +2627,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "LED*WS2812*PLCC*5.0x5.0mm*P3.2mm*"
+			(property "ki_fp_filters" "WS2812B-4020*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2651,7 +2638,7 @@
 					)
 				)
 			)
-			(symbol "WS2812B_5050_1_0_0"
+			(symbol "WS2812B_4020_RGB_LED_0_0"
 				(text "RGB"
 					(at 2.286 -4.191 0)
 					(effects
@@ -2661,7 +2648,7 @@
 					)
 				)
 			)
-			(symbol "WS2812B_5050_1_0_1"
+			(symbol "WS2812B_4020_RGB_LED_0_1"
 				(polyline
 					(pts
 						(xy 1.27 -2.54) (xy 1.778 -2.54)
@@ -2758,7 +2745,7 @@
 					)
 				)
 			)
-			(symbol "WS2812B_5050_1_1_1"
+			(symbol "WS2812B_4020_RGB_LED_1_1"
 				(pin power_in line
 					(at 0 7.62 270)
 					(length 2.54)
@@ -2769,7 +2756,7 @@
 							)
 						)
 					)
-					(number "1"
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2787,7 +2774,7 @@
 							)
 						)
 					)
-					(number "2"
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2805,7 +2792,7 @@
 							)
 						)
 					)
-					(number "3"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2823,7 +2810,7 @@
 							)
 						)
 					)
-					(number "4"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -8349,8 +8336,7 @@
 		)
 	)
 	(symbol
-		(lib_name "WS2812B_5050_1")
-		(lib_id "SparkFun-LED:WS2812B_5050")
+		(lib_id "KMLib_IC_Digital:WS2812B_4020_RGB_LED")
 		(at 30.48 40.64 0)
 		(unit 1)
 		(body_style 1)
@@ -8370,7 +8356,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B_5050"
+		(property "Value" "WS2812B-4020"
 			(at 22.86 48.514 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8380,7 +8366,7 @@
 				)
 			)
 		)
-		(property "Footprint" "KMLib_IC_SMD:WS2812-5050-4PIN"
+		(property "Footprint" "KMLib_IC_SMD:WS2812B-4020"
 			(at 13.97 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -8392,7 +8378,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn.sparkfun.com/datasheets/BreakoutBoards/WS2812B.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C965557.html"
 			(at -2.54 51.435 0)
 			(hide yes)
 			(show_name no)
@@ -8404,7 +8390,7 @@
 				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller"
+		(property "Description" "Worldsemi WS2812B-4020 side-emitting RGB LED with integrated controller, 4.0 x 2.0 mm, one-wire 800 kbit/s GRB, VDD 3.7 to 5.3 V"
 			(at 30.48 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -8415,28 +8401,17 @@
 				)
 			)
 		)
-		(property "PROD_ID" "DIO-12503"
-			(at 30.48 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
-			(uuid "583ce4e6-c782-416d-803c-3821e00b0361")
-		)
-		(pin "4"
 			(uuid "c7fa80a3-2147-4499-a174-62c20fbcff5e")
 		)
-		(pin "3"
-			(uuid "cc7a9319-74ac-4d82-bfd8-7738ef0b3437")
-		)
 		(pin "2"
+			(uuid "583ce4e6-c782-416d-803c-3821e00b0361")
+		)
+		(pin "3"
 			(uuid "cb9b3b66-f521-42c7-806a-3182d4f999c4")
+		)
+		(pin "4"
+			(uuid "cc7a9319-74ac-4d82-bfd8-7738ef0b3437")
 		)
 		(instances
 			(project "BREAD_Slice"
@@ -11186,6 +11161,240 @@
 			(project "BREAD_Slice"
 				(path "/66043bca-a260-4915-9fce-8a51d324c687"
 					(page "3")
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 20.32 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0cdcdf85-2ec2-47eb-a89c-ee1aad1be332")
+		(property "Reference" "C7"
+			(at 18.796 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100n 50V X7R"
+			(at 22.606 30.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 20.32 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 20.32 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 20.32 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c4950cfd-add9-4a60-8d0c-0d7ced48c410")
+		)
+		(pin "2"
+			(uuid "b2678dd5-91a6-47aa-b5d5-2ddfe94efb31")
+		)
+		(instances
+			(project "BREAD_Slice"
+				(path "/66043bca-a260-4915-9fce-8a51d324c687"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 20.32 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "34a67aa4-4061-49e8-97d1-c70b2b46871b")
+		(property "Reference" "#PWR025"
+			(at 20.32 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 20.32 24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 20.32 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 20.32 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 20.32 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0bb73f32-0600-4c46-b4a3-14faae9bd11c")
+		)
+		(instances
+			(project "BREAD_Slice"
+				(path "/66043bca-a260-4915-9fce-8a51d324c687"
+					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 20.32 33.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5bca5f3c-ab65-425a-b646-072e1570b614")
+		(property "Reference" "#PWR026"
+			(at 20.32 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 20.32 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 20.32 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 20.32 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 20.32 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5f1fdae1-6d86-4ac1-a883-4134c583faa6")
+		)
+		(instances
+			(project "BREAD_Slice"
+				(path "/66043bca-a260-4915-9fce-8a51d324c687"
+					(reference "#PWR026")
+					(unit 1)
 				)
 			)
 		)
