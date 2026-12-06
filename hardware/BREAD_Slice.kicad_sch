@@ -4859,14 +4859,25 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 39.37) (xy 44.45 39.37)
+			(xy 44.45 39.37) (xy 49.53 39.37)
 		)
 		(stroke
 			(width 0.2032)
 			(type default)
 			(color 0 132 132 1)
 		)
-		(uuid "5ca4be1c-537e-4a4a-b344-d0c8ffde8546")
+		(uuid "e867c7af-782f-4e5d-a269-df847e4cb300")
+	)
+	(wire
+		(pts
+			(xy 54.61 39.37) (xy 55.88 39.37)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 0 132 132 1)
+		)
+		(uuid "9a05294a-ef72-436a-86bc-3497a68ad8ad")
 	)
 	(wire
 		(pts
@@ -11723,6 +11734,85 @@
 			(color 0 132 132 1)
 		)
 		(uuid "6590bf48-0c50-4759-80fb-e41e2e58c6f5")
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 52.07 39.37 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c17b6256-f0f2-4fa1-b52c-72d61ce0045a")
+		(property "Reference" "R30"
+			(at 52.07 37.719 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 50.8 40.894 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 52.07 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Series resistor on the bus e-stop line into the Nano"
+			(at 52.07 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fcf8a8d0-1580-43e2-8d37-9fc7e0ab8590")
+		)
+		(pin "2"
+			(uuid "261d960a-b6a1-4e74-86bc-404898e93601")
+		)
+		(instances
+			(project "BREAD_Slice"
+				(path "/66043bca-a260-4915-9fce-8a51d324c687"
+					(reference "R30")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(sheet_instances
 		(path "/"
