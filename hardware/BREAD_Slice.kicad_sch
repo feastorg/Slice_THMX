@@ -3863,17 +3863,6 @@
 		)
 		(uuid "05814463-547c-46ad-b0cc-3b360e434305")
 	)
-	(text "removed int from backplane \nto use with IC int"
-		(exclude_from_sim no)
-		(at 40.132 57.15 0)
-		(effects
-			(font
-				(size 0.762 0.762)
-			)
-			(justify left)
-		)
-		(uuid "06e1aca8-1902-4c2a-9a73-278efdc6b009")
-	)
 	(text "5V Switching Supply"
 		(exclude_from_sim no)
 		(at 42.672 61.722 0)
@@ -4096,13 +4085,36 @@
 		(color 0 0 0 1)
 		(uuid "faed2490-3384-4627-a48a-880bb5e1b540")
 	)
-	(no_connect
-		(at 27.94 143.51)
-		(uuid "00de33b6-347f-4b10-ba0f-123775ece41f")
+	(wire
+		(pts
+			(xy 16.51 143.51) (xy 27.94 143.51)
+		)
+		(stroke
+			(width 0.2032)
+			(type default)
+			(color 160 32 240 1)
+		)
+		(uuid "4b74c6a6-1f28-4325-ade4-09ed499e6017")
 	)
-	(no_connect
-		(at 44.45 41.91)
-		(uuid "04a8e895-5bb8-4bd6-ad95-b455dd1c90fa")
+	(label "LTC_INT"
+		(at 16.51 143.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "611b9bb5-24e3-4135-b6c2-54a26efc0508")
+	)
+	(label "INT"
+		(at 44.45 41.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ecb00bcc-b39f-4723-8c76-ce30eb32de96")
 	)
 	(no_connect
 		(at 54.61 130.81)
@@ -6174,7 +6186,7 @@
 		)
 		(uuid "adf510ac-7547-4a52-b480-2f43f4ead38c")
 	)
-	(label "INT"
+	(label "LTC_INT"
 		(at 209.55 93.98 180)
 		(effects
 			(font
