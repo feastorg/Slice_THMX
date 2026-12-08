@@ -5,7 +5,7 @@
 	(uuid "23653ef3-d3c4-4f0d-bcd6-0d877002e4db")
 	(paper "A4")
 	(title_block
-		(title "BREAD Slice / Thermocouple Multiplexer / SLC_THMX")
+		(title "SLC_THMX G3 r1")
 		(date "2026-12")
 		(rev "G3 r1")
 		(comment 1 "LTC2983 multi-sensor temperature converter")
