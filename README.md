@@ -11,7 +11,7 @@ over SPI.
 **Board:** L, 100 × 145 mm, 4 layers · **MCU:** Arduino Nano ·
 **Generation:** G3 · details in [`slice.yaml`](slice.yaml)
 
-**Site:** [schematic, board renders, fab outputs and case](https://feastorg.github.io/Slice_THMX/)
+**Site:** [schematic, board renders, fab outputs and case](https://feastorg.github.io/hardware/Slice_THMX/)
 
 ## Connections
 
