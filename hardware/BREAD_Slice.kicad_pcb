@@ -7,6 +7,11 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "SLC_THMX G3 r1")
+		(date "2026-12")
+		(rev "G3 r1")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(4 "In1.Cu" signal)
@@ -37078,6 +37083,17 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "df8066da-1e3e-4ac2-a071-0c4ab5fc2669")
+	)
+	(gr_text "${SOURCE_STAMP}"
+		(at 86 83 0)
+		(layer "F.SilkS")
+		(uuid "8387ea75-bddc-533e-a414-e7816c3f556c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
 	)
 	(gr_text "PWRGND - GNDD"
 		(at 64.05 169.88 0)
