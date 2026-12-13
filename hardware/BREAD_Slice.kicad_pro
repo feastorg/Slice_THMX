@@ -691,5 +691,7 @@
       "Dual Selectable SE-DE Thermocouple CJC Input6"
     ]
   ],
-  "text_variables": {}
+  "text_variables": {
+    "SOURCE_STAMP": "UNSTAMPED"
+  }
 }
