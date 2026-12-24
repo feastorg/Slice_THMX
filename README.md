@@ -67,8 +67,10 @@ to CH20 through R2 (1k).
 
 D0, D1, D7, D8, A0-A3, A6 and A7 are not connected.
 
-The buffers' inputs take 5 V with their supply off, so a Nano powered over
-USB with no +12 V does not drive the unpowered LTC2983. They also give the
+The buffers' inputs take 5 V whatever their supply, so a Nano powered over
+USB with no +12 V does not drive the LTC2983 with +5VA off or low. (The
+AP63205 probably feeds +5 V back to the +12 V net then, so +5VA may sit low
+rather than at zero: reasoned, not measured.) They also give the
 LTC2983 its input-high level, which is 0.5 V below its own supply.
 
 ## Status
@@ -80,7 +82,10 @@ LTC2983 its input-high level, which is 0.5 V below its own supply.
   the top. The other 32 are soldered by hand: A1, D1, J1-J14, SW1-SW6 and U2 on
   the top, and the core's C1-C4, C7, L1, R29, R30 and U1 on the back. JLC has no stock
   of U2 (LTC2983CLX#PBF, 2026-12-23): buy it elsewhere and solder it by hand, an LQFP-48
-  with 0.5 mm pitch.
+  with 0.5 mm pitch. JLC places Q1-Q6, between the terminals; if you solder them
+  yourself, do it before J3-J14.
+  Before ordering SW1-SW6 (CTS 204-3ST), check the land and the pins against CTS's 204
+  sheet or a real switch: neither has been done.
 - Tested: no bench records.
 
 ## Use
@@ -99,6 +104,11 @@ three switches A, B and C and gives the two main settings; 1 is closed:
 
 0 1 1 and 1 1 1 are invalid: they join the two thermocouples.
 
+The single-ended settings (1 0 1, 1 0 0 and 0 0 1) need insulated probes. They
+read the + wire against GNDA, so any offset between a grounded probe's own
+ground and GNDA adds to the reading: about 24 °C per mV for type K. For a
+probe grounded at its tip use 0 1 0.
+
 Use 1 1 0 for an insulated probe: with no tie its voltage is undefined, and
 the LTC2983 measures only from 50 mV below GNDA to 0.3 V below +5VA. In the
 0 1 0 setting the probe's own ground must stay inside that range.
@@ -111,24 +121,28 @@ requires of a G3 board. For the LTC2983 (data sheet Rev. D):
 - set each cold-junction channel as a single-ended diode with three readings,
   which cancels the resistance of the trace and the transistor. At 10/80 µA,
   two readings are off by about 0.4 °C per ohm;
-- write each transistor's own ideality factor after a one-point check (below);
+- write an ideality factor of 1.003, the LTC2983's default, to start with, and
+  each transistor's own after a one-point check (below);
 - use 10 µA for the open-circuit check.
 
 The data sheet and reference code links are in [`documentation/`](documentation/).
 
 ## Accuracy
 
-Calculated, not measured. Type K at 500 °C, LTC2983 figures from its data
-sheet (Table 1, for the I grade), worst case added up:
+Calculated, not measured. Type K at 500 °C with the LTC2983CLX (C grade, 0 to
+70 °C), worst case added up. The data sheet's Table 1 is for the I grade. I use
+it for the C grade too, whose reference may drift more per degree (20 against
+15 ppm/°C) but over a shorter range: 900 ppm from 25 °C to its limit on both.
 
 | Source | Uncalibrated | After a one-point check | Basis |
 | --- | --- | --- | --- |
 | LTC2983, type K: 0.12 % + 0.05 °C | ±0.65 °C | ±0.65 °C | data sheet |
 | LTC2983, diode | ±0.25 °C | ±0.25 °C | data sheet |
 | transistor's ideality factor | ±0.9 °C | 0 | 0.30 °C per 0.001 at 25 °C, for an assumed spread of ±0.003; no maker specifies it |
-| sensor to terminal pins | ±0.1 °C | ±0.1 °C | thermal model, below |
+| sensor to the mean of a channel's two pins, type K wire | ±0.1 °C | ±0.1 °C | thermal model, below |
 | input leakage, 1 nA through 2 kΩ | ±0.05 °C | ±0.05 °C | data sheet, 41 µV/°C |
-| **Total** | **±2.0 °C** | **±1.1 °C** | the probe's own tolerance comes on top |
+| noise: ±0.08 °C type K, ±0.2 °C diode with three readings | ±0.28 °C | ±0.28 °C | data sheet; the diode with averaging on |
+| **Total** | **±2.2 °C** | **±1.3 °C** | the probe's own tolerance comes on top |
 
 - **One-point check:** with the board at a known, even temperature, set the
   ideality factor so that the diode channel reads it.
@@ -138,10 +152,12 @@ sheet (Table 1, for the I grade), worst case added up:
   that joins the ground plane only through a 3 mm neck.
 - **Gradient:** [`hardware/sim/cold_junction.py`](hardware/sim/cold_junction.py)
   solves a 2-D heat balance of the board as drawn. With 0.8 W on the board in
-  still air, a channel's pins are within 0.05 °C of the sensor; with every
-  second probe's wires in air 10 °C hotter, within 0.1 °C. It takes the pin's
-  temperature, not the wire's under the screw, and has not been checked on a
-  board. A draught on the terminals is not in it.
+  still air, the mean of a channel's pins is within 0.05 °C of the sensor; with
+  every second probe's wires in air 10 °C hotter, within 0.1 °C. That is for
+  24 AWG type K wire. A copper leg (type T) carries about four times the heat,
+  so expect about four times the error. The model stops at the pin: the step
+  from the pin to the clamp, and a draught on the terminals, are not in it. It
+  has not been checked on a board.
 
 +5VA is 4.84 V nominal, 4.65 to 5.04 V over the regulator's ±2.5 % and 1 %
 resistors, inside the LTC2983's 2.85 to 5.25 V and the buffers' 4.5 to 5.5 V.

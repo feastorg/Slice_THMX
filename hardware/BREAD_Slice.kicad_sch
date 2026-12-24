@@ -15682,7 +15682,7 @@
 		)
 		(uuid "68a6d643-a15f-5da5-942c-983248d41c2e")
 	)
-	(text "SPI Buffers\nLTC2983 logic at +5VA levels. The inputs take 5 V while +5VA is off (USB, no 12 V)."
+	(text "SPI Buffers\nLTC2983 logic at +5VA levels. The inputs take 5 V with +5VA off or low (USB, no 12 V)."
 		(exclude_from_sim no)
 		(at 278 25 0)
 		(effects
