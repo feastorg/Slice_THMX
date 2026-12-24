@@ -44,9 +44,9 @@ miniature plug: cut the plug off and wire the probe to the terminal, or use a
 short lead of the same thermocouple type from an in-line socket. With no
 plugs, nothing passes the front panel but the wires, below its face.
 
-J2, a 3-pin header inside the board with no silkscreen label, brings out
-two spare LTC2983 inputs: pin 1 GNDA, pin 2 to CH19 through R1 (1k), pin 3
-to CH20 through R2 (1k).
+J2, a 3-pin header inside the board, brings out two spare LTC2983 inputs:
+pin 1 GNDA (marked GND), pin 2 to CH19 through R1 (1k), pin 3 to CH20
+through R2 (1k).
 
 ## Nano pin map
 
@@ -68,10 +68,9 @@ to CH20 through R2 (1k).
 D0, D1, D7, D8, A0-A3, A6 and A7 are not connected.
 
 The buffers' inputs take 5 V whatever their supply, so a Nano powered over
-USB with no +12 V does not drive the LTC2983 with +5VA off or low. (The
-AP63205 probably feeds +5 V back to the +12 V net then, so +5VA may sit low
-rather than at zero: reasoned, not measured.) They also give the
-LTC2983 its input-high level, which is 0.5 V below its own supply.
+USB with no +12 V does not drive the LTC2983 with +5VA off or low.
+They also give the LTC2983 its input-high level, which is 0.5 V below its own
+supply.
 
 ## Status
 
@@ -79,16 +78,31 @@ LTC2983 its input-high level, which is 0.5 V below its own supply.
   Thermocouple Multiplexer / SLC_THMX / G3 r2 12-2026".
 - Assembly: snap the JLC panel's rails off and sand the edge before soldering the
   hand parts; a break-off tab sits partly in front of D1. JLC places 97 parts, all on
-  the top. The other 32 are soldered by hand: A1, D1, J1-J14, SW1-SW6 and U2 on
-  the top, and the core's C1-C4, C7, L1, R29, R30 and U1 on the back. JLC has no stock
-  of U2 (LTC2983CLX#PBF, 2026-12-23): buy it elsewhere and solder it by hand, an LQFP-48
+  the top. The other 33 are soldered by hand: A1, D1, J1-J14, SW1-SW6 and U2 on
+  the top, and the core's C1-C4, C7, L1, R29, R30 and U1, and C36, on the back. JLC has no
+  stock of U2 (LTC2983CLX#PBF, 2026-12-23): buy it elsewhere and solder it by hand, an LQFP-48
   with 0.5 mm pitch. JLC places Q1-Q6, between the terminals; if you solder them
   yourself, do it before J3-J14.
   Before ordering SW1-SW6 (CTS 204-3ST), check the land and the pins against CTS's 204
-  sheet or a real switch: neither has been done.
+  sheet or a real switch: neither has been done. The land is KiCad's own, with 8.61 mm
+  between the rows.
 - Tested: no bench records.
 
 ## Use
+
+**Do not plug USB into a Slice that sits in an unpowered Loaf.** USB feeds the
+Nano's +5V. From there current runs back through the buck (L1, then U1's
+internal switch) onto the +12V bus, at about 4 V by calculation. Every Slice in
+the Loaf shares that bus, so one laptop port may try to power them all. Power
+the Loaf first, or take the Slice out.
+
+**Thermocouples only.** The inputs are not isolated: they share one ground, and
+through it the Loaf's. Never fix a probe to anything live, and never connect 12
+or 24 V: each wire meets a 6.8 V diode to ground before its 1 kΩ, and the diode
+burns.
+
+**Do not use this board alone to protect a heater.** Shorted probe leads read the
+terminal's temperature, with no fault. A reversed probe reads the wrong way.
 
 Set each pair's DIP switch before fitting the board. The silkscreen marks the
 three switches A, B and C and gives the two main settings; 1 is closed:
