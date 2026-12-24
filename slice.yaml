@@ -1,8 +1,8 @@
-# slice.yaml: BREAD Slice manifest, schema 2.2 (bread-infra spec/slice/slice-manifest-spec.md)
-schema_version: '2.2'
+# slice.yaml: BREAD Slice manifest, schema 2.4 (bread-infra spec/slice/slice-manifest-spec.md)
+schema_version: '2.4'
 id: slice-thmx
 name: Thermocouple Multiplexer
-summary: Multi-channel thermocouple reader with LTC2983 universal temperature sensor IC.
+summary: Twelve-channel thermocouple reader with an LTC2983 and a cold-junction sensor for each pair of terminals.
 category: sensing
 status: development
 hardware:
@@ -17,6 +17,20 @@ hardware:
   mcu:
     form_factor: nano
   core: v1
+  heights:   # parts with no 3D model: the terminals' drawing (8.3 +0.3) and the DGN package's maximum
+    J3: 8.6
+    J4: 8.6
+    J5: 8.6
+    J6: 8.6
+    J7: 8.6
+    J8: 8.6
+    J9: 8.6
+    J10: 8.6
+    J11: 8.6
+    J12: 8.6
+    J13: 8.6
+    J14: 8.6
+    U3: 1.1
 interfaces:
   host:
     address_default: null
