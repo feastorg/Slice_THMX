@@ -132,10 +132,14 @@ Use 1 1 0 for an insulated probe: with no tie its voltage is undefined, and
 the LTC2983 measures only from 50 mV below GNDA to 0.3 V below +5VA. In the
 0 1 0 setting the probe's own ground must stay inside that range.
 
-Firmware: none yet (`firmware/` is a placeholder). It must read the e-stop
-(D2) with no internal pull-up, as
-[Slice firmware](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-input)
-requires of a G3 board. For the LTC2983 (data sheet Rev. D):
+Firmware: none yet (`firmware/` is a placeholder).
+
+**D2 is the stack's e-stop.** Never make it an output and never switch its pull-up on: one
+Slice that drives it high keeps every Slice running. Do not run example sketches that use
+pins 2 to 5: D3, D4 and D5 are INT, SYNC and the status LED.
+([Slice firmware](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-input))
+
+For the LTC2983 (data sheet Rev. D):
 
 - set each cold-junction channel as a single-ended diode with three readings,
   which cancels the resistance of the trace and the transistor. At 10/80 µA,
