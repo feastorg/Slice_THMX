@@ -101,6 +101,11 @@ through it the Loaf's. Never fix a probe to anything live, and never connect 12
 or 24 V: each wire meets a 6.8 V diode to ground before its 1 kΩ, and the diode
 burns.
 
+**In a tank, a grounded junction or a bare bead joins the water to the Loaf's ground,**
+as the probes of AQPH, AQOR, AQEC and AQDO do. Current through the water then upsets
+their readings. Use insulated junctions there, also where a switch
+setting below allows a grounded tip.
+
 **Do not use this board alone to protect a heater.** Shorted probe leads read the
 terminal's temperature, with no fault. A reversed probe reads the wrong way.
 
