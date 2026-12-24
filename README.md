@@ -52,7 +52,7 @@ through R2 (1k).
 
 | Pin | Net | Purpose |
 | --- | --- | --- |
-| D2 | ESTOP | E-stop input, LOW = stop; bus pin 6 through R30 (1k), R29 (100k) to GND on the Nano side |
+| D2 | ESTOP | E-stop input, LOW = stop, through the buffer U8 |
 | D3 | INT | bus pin 7 |
 | D4 | SYNC | bus pin 8 |
 | D5 | LED | WS2812B-4020 status LED (D1) data |
@@ -77,9 +77,9 @@ supply.
 - Built: not yet built. The silkscreen title reads "BREAD Slice /
   Thermocouple Multiplexer / SLC_THMX / G3 r2 12-2026".
 - Assembly: snap the JLC panel's rails off and sand the edge before soldering the
-  hand parts; a break-off tab sits partly in front of D1. JLC places 97 parts, all on
-  the top. The other 35 are soldered by hand: A1, D1, J1-J14, SW1-SW6 and U2 on
-  the top, and the core's C1-C4, C7, L1, R29, R30, R35, R36 and U1, and C36, on the back. JLC has no
+  hand parts; a break-off tab sits partly in front of D1. JLC places 102 parts, all on
+  the top. The other 33 are soldered by hand: A1, D1, J1-J14, SW1-SW6 and U2 on
+  the top, and the core's C1-C4, C7, L1, R35, R36 and U1, and C36, on the back. JLC has no
   stock of U2 (LTC2983CLX#PBF, 2026-12-23): buy it elsewhere and solder it by hand, an LQFP-48
   with 0.5 mm pitch. JLC places Q1-Q6, between the terminals; if you solder them
   yourself, do it before J3-J14.
@@ -133,9 +133,9 @@ the LTC2983 measures only from 50 mV below GNDA to 0.3 V below +5VA. In the
 
 Firmware: none yet (`firmware/` is a placeholder).
 
-**D2 is the stack's e-stop.** Never make it an output and never switch its pull-up on: one
-Slice that drives it high keeps every Slice running. Do not run example sketches that use
-pins 2 to 5: D3, D4 and D5 are INT, SYNC and the status LED.
+**D2 is the stack's e-stop.** Never make it an output and never switch its pull-up on: U8 keeps
+such a sketch from holding the other Slices at run, but this Slice would no longer see a stop.
+Do not run example sketches that use pins 2 to 5: D3, D4 and D5 are INT, SYNC and the status LED.
 ([Slice firmware](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-input))
 
 For the LTC2983 (data sheet Rev. D):
