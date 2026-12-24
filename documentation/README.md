@@ -6,8 +6,7 @@ https://github.com/analogdevicesinc/Linduino/blob/master/LTSketchbook/libraries/
 
 https://github.com/ArduinoHannover/LTC298X/tree/master
 
-## Parts Dump
+## Parts
 
-- Connectors: https://mou.sr/42ep9vU
-- dip switch
-  - https://www.digikey.ca/en/products/detail/cts-electrocomponents/219-3MSTR/5224026
+- Terminals: 4UCON 19963, 2-way 3.5 mm: http://www.4uconnector.com/online/object/4udrawing/19963.pdf
+- DIP switches: CTS 204-3ST: https://www.ctscorp.com/wp-content/uploads/204.pdf

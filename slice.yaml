@@ -1,8 +1,8 @@
-# slice.yaml: BREAD Slice manifest, schema 2.2 (bread-infra spec/slice/slice-manifest-spec.md)
-schema_version: '2.2'
+# slice.yaml: BREAD Slice manifest, schema 2.4 (bread-infra spec/slice/slice-manifest-spec.md)
+schema_version: '2.4'
 id: slice-thmx
 name: Thermocouple Multiplexer
-summary: Multi-channel thermocouple reader with LTC2983 universal temperature sensor IC.
+summary: Twelve-channel thermocouple reader with an LTC2983 and a cold-junction sensor for each pair of terminals.
 category: sensing
 status: development
 hardware:
@@ -14,18 +14,23 @@ hardware:
     thickness: 1.6mm
   mounting:
     pattern: slice-L-v0
-  exceptions:
-  - item: outline
-    reason: the board is 100.12 x 144.89, the outline drift inherited from the Nucleo L template, inside the case's 0.3 clearance
-    retire_by: the next board revision draws the 100 x 145 L outline
-    issue: 2
-  - item: holes
-    reason: three holes drifted off the 5 mm inset with the outline, so the case puts its bosses at the board's holes
-    retire_by: the next board revision puts the holes at the 5 mm inset
-    issue: 2
   mcu:
     form_factor: nano
   core: v1
+  heights:   # parts with no 3D model: the terminals' drawing (8.3 +0.3) and the DGN package's maximum
+    J3: 8.6
+    J4: 8.6
+    J5: 8.6
+    J6: 8.6
+    J7: 8.6
+    J8: 8.6
+    J9: 8.6
+    J10: 8.6
+    J11: 8.6
+    J12: 8.6
+    J13: 8.6
+    J14: 8.6
+    U3: 1.1
 interfaces:
   host:
     address_default: null

@@ -5,9 +5,9 @@
 	(uuid "685f6b88-334a-4f47-946d-56d45b358557")
 	(paper "A4")
 	(title_block
-		(title "SLC_THMX G3 r1")
+		(title "SLC_THMX G3 r2")
 		(date "2026-12")
-		(rev "G3 r1")
+		(rev "G3 r2")
 		(comment 1 "TPS7A4901 LDO: +12V to +5VA for the analog front end")
 	)
 	(lib_symbols
@@ -1377,7 +1377,7 @@
 				)
 			)
 		)
-		(property "Value" "99"
+		(property "Value" "154k"
 			(at 180.594 90.932 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1410,6 +1410,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 177.8 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1543T5E"
+			(at 177.8 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17472"
 			(at 177.8 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -1458,7 +1480,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10n"
+		(property "Value" "10n 50V X7R"
 			(at 170.18 91.4335 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1492,6 +1514,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 167.64 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21B103KBANNNC"
+			(at 167.64 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1710"
 			(at 167.64 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -1540,7 +1584,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10u 25V X5R"
 			(at 104.14 106.6735 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1574,6 +1618,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 106.68 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A106KAYNNNE"
+			(at 106.68 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
 			(at 106.68 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -1621,7 +1687,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10u 25V X5R"
 			(at 189.23 91.4335 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1655,6 +1721,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 186.69 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A106KAYNNNE"
+			(at 186.69 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
 			(at 186.69 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -1724,7 +1812,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "TPS7A4901DGNR"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps7a49.pdf"
 			(at 160.02 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -1737,6 +1825,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 180.34 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPS7A4901DGNR"
+			(at 180.34 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C16430"
 			(at 180.34 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -1805,7 +1915,7 @@
 				)
 			)
 		)
-		(property "Value" "99"
+		(property "Value" "49.9k"
 			(at 180.594 101.092 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1838,6 +1948,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 177.8 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F4992T5E"
+			(at 177.8 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17719"
 			(at 177.8 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -1964,7 +2096,7 @@
 				)
 			)
 		)
-		(property "Value" "10n"
+		(property "Value" "10n 50V X7R"
 			(at 113.792 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1997,6 +2129,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 116.84 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21B103KBANNNC"
+			(at 116.84 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1710"
 			(at 116.84 97.79 0)
 			(hide yes)
 			(show_name no)
