@@ -5,9 +5,9 @@
 	(uuid "3db7b904-7094-43af-86e8-f3ba6508cd90")
 	(paper "A4")
 	(title_block
-		(title "SLC_THMX G3 r1")
+		(title "SLC_THMX G3 r2")
 		(date "2026-12")
-		(rev "G3 r1")
+		(rev "G3 r2")
 		(comment 1 "Thermocouple input pair: SE/DE select, cold-junction transistor, filter, ESD")
 	)
 	(lib_symbols
@@ -1430,7 +1430,7 @@
 		)
 		(uuid "952ddee6-4476-4d8b-b9d8-654dab8f5165")
 	)
-	(text "swA	swB	swC	|	config\n-------------------------\n1	0	1	| 2-ch. single-end\n0	1	0	| 1-ch. diff-end\n-------------------------\n0	0	0	| 0-ch. (disconn.)\n0	0	1	| 1ch. single-end (TCB)\n1	0	0	| 1ch. single-end (TCA)\n0	1	1	| INVALID\n1	1	0	| INVALID\n1	1	1	| INVALID\n"
+	(text "swA\tswB\tswC\t|\tconfig\n-------------------------\n1\t0\t1\t| 2-ch. single-end\n1\t1\t0\t| 1-ch. diff-end (TCA)\n0\t1\t0\t| same, probe grounded\n-------------------------\n0\t0\t0\t| 0-ch. (disconn.)\n0\t0\t1\t| 1ch. single-end (TCB)\n1\t0\t0\t| 1ch. single-end (TCA)\n0\t1\t1\t| INVALID\n1\t1\t1\t| INVALID\n"
 		(exclude_from_sim no)
 		(at 80.518 47.752 0)
 		(effects
@@ -2075,7 +2075,7 @@
 		)
 		(uuid "ffb4f976-46b2-4be5-bca7-8f155133ed86")
 	)
-	(label "CH1"
+	(label "CHA"
 		(at 149.86 45.72 180)
 		(effects
 			(font
@@ -2235,7 +2235,7 @@
 		)
 		(uuid "be17ffff-85e5-4cd3-87c8-a881808e857c")
 	)
-	(label "CH2"
+	(label "CHB"
 		(at 149.86 78.74 180)
 		(effects
 			(font
@@ -2374,6 +2374,28 @@
 				)
 			)
 		)
+		(property "MPN" "0603WAF1001T5E"
+			(at 128.27 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 128.27 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bd83583f-4863-4a2b-8db1-6adde62654b5")
 		)
@@ -2473,6 +2495,28 @@
 				)
 			)
 		)
+		(property "MPN" "0603WAF1001T5E"
+			(at 128.27 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 128.27 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "47244e65-8075-4504-b6d2-fd5abe28294c")
 		)
@@ -2531,7 +2575,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1u"
+		(property "Value" "100n 50V X7R"
 			(at 144.78 52.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2565,6 +2609,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 140.97 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 140.97 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 140.97 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -2632,7 +2698,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "DF2S6.8MFS_L3M"
+		(property "Value" "DF2S6.8MFS"
 			(at 108.712 161.798 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2655,7 +2721,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "DF2S6.8MFS_L3M"
+		(property "Datasheet" ""
 			(at 96.52 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -2668,6 +2734,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 96.52 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DF2S6.8MFS,L3M"
+			(at 96.52 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1974491"
 			(at 96.52 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -2745,7 +2833,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-2-3.5-H_1x02_P3.50mm_Horizontal"
+		(property "Footprint" "TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal"
 			(at 44.196 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -2757,7 +2845,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://www.4uconnector.com/online/object/4udrawing/19963.pdf"
 			(at 44.45 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -2770,6 +2858,28 @@
 		)
 		(property "Description" "2-way screw terminal, 3.5 mm: 1 = TC+, 2 = TC-"
 			(at 44.45 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "19963"
+			(at 49.53 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 49.53 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2878,6 +2988,28 @@
 				)
 			)
 		)
+		(property "MPN" "0603WAF1001T5E"
+			(at 128.27 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 128.27 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f99e1292-e413-4365-b79b-559786cbce57")
 		)
@@ -2934,7 +3066,7 @@
 				)
 			)
 		)
-		(property "Value" "0.01u"
+		(property "Value" "10n 50V X7R"
 			(at 64.77 65.024 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2967,6 +3099,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 64.77 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603B103K500NT"
+			(at 64.77 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C57112"
 			(at 64.77 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3034,7 +3188,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "DF2S6.8MFS_L3M"
+		(property "Value" "DF2S6.8MFS"
 			(at 108.712 130.048 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3057,7 +3211,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "DF2S6.8MFS_L3M"
+		(property "Datasheet" ""
 			(at 96.52 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -3070,6 +3224,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 96.52 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DF2S6.8MFS,L3M"
+			(at 96.52 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1974491"
 			(at 96.52 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -3180,6 +3356,28 @@
 				)
 			)
 		)
+		(property "MPN" "204-3ST"
+			(at 86.36 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 86.36 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "f33c4d9a-0eb8-478e-ba6b-d7e37328af68")
 		)
@@ -3250,7 +3448,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MMBT3904"
+		(property "Value" "MMBT3904W"
 			(at 58.674 72.644 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3261,7 +3459,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
 			(at 48.26 70.485 0)
 			(hide yes)
 			(show_name no)
@@ -3274,7 +3472,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf"
+		(property "Datasheet" ""
 			(at 53.34 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3286,7 +3484,29 @@
 				(justify left)
 			)
 		)
-		(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23"
+		(property "Description" "NPN transistor wired as a diode: the pair's cold-junction sensor"
+			(at 53.34 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MMBT3904WT1G"
+			(at 53.34 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
 			(at 53.34 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3357,7 +3577,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "DF2S6.8MFS_L3M"
+		(property "Value" "DF2S6.8MFS"
 			(at 108.712 178.308 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3380,7 +3600,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "DF2S6.8MFS_L3M"
+		(property "Datasheet" ""
 			(at 96.52 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -3393,6 +3613,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 96.52 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DF2S6.8MFS,L3M"
+			(at 96.52 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1974491"
 			(at 96.52 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -3461,7 +3703,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1u"
+		(property "Value" "100n 50V X7R"
 			(at 144.78 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3495,6 +3737,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 140.97 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 140.97 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 140.97 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3562,7 +3826,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "DF2S6.8MFS_L3M"
+		(property "Value" "DF2S6.8MFS"
 			(at 108.712 146.558 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3585,7 +3849,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "DF2S6.8MFS_L3M"
+		(property "Datasheet" ""
 			(at 96.52 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -3598,6 +3862,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 96.52 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DF2S6.8MFS,L3M"
+			(at 96.52 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1974491"
 			(at 96.52 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -3675,7 +3961,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-2-3.5-H_1x02_P3.50mm_Horizontal"
+		(property "Footprint" "TerminalBlock_4Ucon:TerminalBlock_4Ucon_1x02_P3.50mm_Horizontal"
 			(at 44.196 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -3687,7 +3973,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://www.4uconnector.com/online/object/4udrawing/19963.pdf"
 			(at 44.45 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -3700,6 +3986,28 @@
 		)
 		(property "Description" "2-way screw terminal, 3.5 mm: 1 = TC+, 2 = TC-"
 			(at 44.45 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "19963"
+			(at 49.53 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 49.53 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3798,6 +4106,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 128.27 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1001T5E"
+			(at 128.27 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
 			(at 128.27 45.72 0)
 			(hide yes)
 			(show_name no)
