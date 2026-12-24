@@ -620,7 +620,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_BJT:2N3904"
+		(symbol "Transistor_BJT:MMBT3904"
 			(pin_names
 				(offset 0)
 				(hide yes)
@@ -631,7 +631,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "Q"
-				(at 5.08 1.905 0)
+				(at 5.08 1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -641,8 +641,8 @@
 					(justify left)
 				)
 			)
-			(property "Value" "2N3904"
-				(at 5.08 0 0)
+			(property "Value" "MMBT3904"
+				(at 5.08 -1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -652,20 +652,18 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
-				(at 5.08 -1.905 0)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.08 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
-						(italic yes)
 					)
-					(justify left)
 				)
 			)
-			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/2N3903-D.PDF"
+			(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -674,10 +672,31 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, TO-92"
+			(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "NPN"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=B 2=E 3=C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -699,18 +718,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "TO?92*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "2N3904_0_1"
+			(symbol "MMBT3904_0_1"
 				(polyline
 					(pts
 						(xy -2.54 0) (xy 0.635 0)
@@ -747,7 +755,7 @@
 					)
 				)
 			)
-			(symbol "2N3904_1_1"
+			(symbol "MMBT3904_1_1"
 				(polyline
 					(pts
 						(xy 0.635 0.635) (xy 2.54 2.54)
@@ -784,10 +792,10 @@
 						(type outline)
 					)
 				)
-				(pin passive line
-					(at 2.54 -5.08 90)
+				(pin input line
+					(at -5.08 0 0)
 					(length 2.54)
-					(name "E"
+					(name "B"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -802,10 +810,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at -5.08 0 0)
+				(pin passive line
+					(at 2.54 -5.08 90)
 					(length 2.54)
-					(name "B"
+					(name "E"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1083,9 +1091,10 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "KMLib_Connectors:PCC-SMP-V-K_Board_Thermocouple"
+		(symbol "Connector:Screw_Terminal_01x02"
 			(pin_names
 				(offset 1.016)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1093,29 +1102,27 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at -5.0843 8.262 0)
+				(at 0 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left bottom)
 				)
 			)
-			(property "Value" "PCC-SMP-V-K"
-				(at -5.0879 -7.6318 0)
+			(property "Value" "Screw_Terminal_01x02"
+				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left bottom)
 				)
 			)
-			(property "Footprint" "PCC-SMP-V-K:OMEGA_PCC-SMP-V-K"
-				(at 0.254 -1.27 0)
+			(property "Footprint" ""
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1123,7 +1130,6 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify bottom)
 				)
 			)
 			(property "Datasheet" ""
@@ -1137,7 +1143,7 @@
 					)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1148,55 +1154,7 @@
 					)
 				)
 			)
-			(property "MF" ""
-				(at 0 2.286 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Description_1" "Circuit Board Thermocouple, k Type"
-				(at -0.508 0.508 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Package" ""
-				(at -20.828 1.016 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Price" ""
-				(at -18.288 0.254 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Check_prices" ""
+			(property "ki_keywords" "screw terminal"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1205,22 +1163,9 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify bottom)
 				)
 			)
-			(property "STANDARD" ""
-				(at -1.778 -4.826 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "PARTREV" ""
+			(property "ki_fp_filters" "TerminalBlock*:*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1229,61 +1174,12 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify bottom)
 				)
 			)
-			(property "SnapEDA_Link" ""
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MP" "PCC-SMP-V-K"
-				(at 0.762 5.842 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Availability" ""
-				(at -22.86 0.508 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MANUFACTURER" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(symbol "PCC-SMP-V-K_Board_Thermocouple_0_0"
+			(symbol "Screw_Terminal_01x02_1_1"
 				(rectangle
-					(start -5.08 -5.08)
-					(end 5.08 7.62)
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -1292,74 +1188,108 @@
 						(type background)
 					)
 				)
+				(polyline
+					(pts
+						(xy -0.5334 0.3302) (xy 0.3302 -0.508)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.5334 -2.2098) (xy 0.3302 -3.048)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 0.508) (xy 0.508 -0.3302)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 -2.032) (xy 0.508 -2.8702)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 				(pin passive line
-					(at -10.16 2.54 0)
-					(length 5.08)
-					(name "NEG"
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "N"
+					(number "1"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -10.16 5.08 0)
-					(length 5.08)
-					(name "POS"
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "P"
+					(number "2"
 						(effects
 							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -10.16 -3.81 0)
-					(length 5.08)
-					(name "SHIELD"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "SH1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -10.16 -1.27 0)
-					(length 5.08)
-					(name "SHIELD"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "SH2"
-						(effects
-							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
@@ -1554,12 +1484,6 @@
 		(uuid "398efdf0-a7c8-4599-bc89-5cb62b680fd7")
 	)
 	(junction
-		(at 59.69 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4d53ae10-2d78-4cdd-be56-b749db1e6c57")
-	)
-	(junction
 		(at 140.97 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1570,12 +1494,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "87831532-5674-4976-abad-9e5aea82c000")
-	)
-	(junction
-		(at 59.69 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9e72e248-5a73-4612-944f-bc63963f269a")
 	)
 	(junction
 		(at 140.97 80.01)
@@ -1606,16 +1524,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f0734bd8-2ecc-4bb4-b060-bdcdac567af3")
-	)
-	(wire
-		(pts
-			(xy 59.69 49.53) (xy 68.58 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0062099a-59d1-420f-a64b-5627c172874d")
 	)
 	(wire
 		(pts
@@ -1696,16 +1604,6 @@
 			(type default)
 		)
 		(uuid "302cad01-768f-4433-b1e2-41ecd9ad3f59")
-	)
-	(wire
-		(pts
-			(xy 59.69 48.26) (xy 59.69 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "34e86a71-ed1a-430c-af5c-3dace78ac3f4")
 	)
 	(wire
 		(pts
@@ -1859,16 +1757,6 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 48.26) (xy 54.61 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66bfa746-fcfd-45f8-a857-99a011c4de54")
-	)
-	(wire
-		(pts
 			(xy 54.61 44.45) (xy 76.2 44.45)
 		)
 		(stroke
@@ -1876,16 +1764,6 @@
 			(type default)
 		)
 		(uuid "6d1f9edc-6f7b-4206-8c82-37ba3ef8cca5")
-	)
-	(wire
-		(pts
-			(xy 54.61 97.79) (xy 59.69 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6d90cd8f-e8ec-4742-a3ba-0e2abddaa796")
 	)
 	(wire
 		(pts
@@ -1906,16 +1784,6 @@
 			(type default)
 		)
 		(uuid "77311af6-0191-4acb-8678-75244dc088a3")
-	)
-	(wire
-		(pts
-			(xy 59.69 96.52) (xy 68.58 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7c6c892d-eacf-4f56-93cc-bc3ac6fb5123")
 	)
 	(wire
 		(pts
@@ -2059,26 +1927,6 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 95.25) (xy 59.69 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c9a32bbb-f65c-46c8-89f8-f3e0726d3097")
-	)
-	(wire
-		(pts
-			(xy 59.69 49.53) (xy 59.69 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb608f10-ad97-447a-877c-69983541a482")
-	)
-	(wire
-		(pts
 			(xy 76.2 66.04) (xy 76.2 68.58)
 		)
 		(stroke
@@ -2126,26 +1974,6 @@
 			(type default)
 		)
 		(uuid "dea0ac70-640d-43bc-b219-4be57495c7f3")
-	)
-	(wire
-		(pts
-			(xy 54.61 50.8) (xy 59.69 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e2a52ff7-c01e-44fb-a4cc-3b33a9cc4d3e")
-	)
-	(wire
-		(pts
-			(xy 59.69 96.52) (xy 59.69 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e54bea31-4b06-4156-9139-5939c6b429ff")
 	)
 	(wire
 		(pts
@@ -2229,16 +2057,6 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 95.25) (xy 54.61 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fd3b284f-4f4e-4ba8-b56b-f1af91837d9c")
-	)
-	(wire
-		(pts
 			(xy 106.68 153.67) (xy 114.3 153.67)
 		)
 		(stroke
@@ -2266,16 +2084,6 @@
 			(justify right bottom)
 		)
 		(uuid "0c7fc17c-f9b8-4100-bb45-c828c32ab5c1")
-	)
-	(label "COM"
-		(at 68.58 96.52 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1eba097a-3709-4dbd-9967-95e0d4e1fc14")
 	)
 	(label "TC_2+_1-"
 		(at 113.03 80.01 0)
@@ -2446,16 +2254,6 @@
 			(justify right bottom)
 		)
 		(uuid "ef9b1bf9-4b54-4b27-a1ca-574f587190a3")
-	)
-	(label "COM"
-		(at 68.58 49.53 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f783f47b-ca23-4000-931b-1f1ed65366e2")
 	)
 	(hierarchical_label "CH_CJC_1_2"
 		(shape input)
@@ -2916,8 +2714,8 @@
 		)
 	)
 	(symbol
-		(lib_id "KMLib_Connectors:PCC-SMP-V-K_Board_Thermocouple")
-		(at 44.45 46.99 0)
+		(lib_id "Connector:Screw_Terminal_01x02")
+		(at 49.53 41.91 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -2928,7 +2726,7 @@
 		(dnp no)
 		(uuid "14e30f5a-bfe4-475d-8703-14c9706268e1")
 		(property "Reference" "J7"
-			(at 37.592 45.466 0)
+			(at 49.53 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2937,8 +2735,8 @@
 				)
 			)
 		)
-		(property "Value" "PCC-SMP-V-K"
-			(at 44.704 38.1 0)
+		(property "Value" "TC screw terminal"
+			(at 49.53 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2947,7 +2745,7 @@
 				)
 			)
 		)
-		(property "Footprint" "KMLib_Connectors:OMEGA_PCC-SMP-V-K"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-2-3.5-H_1x02_P3.50mm_Horizontal"
 			(at 44.196 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -2970,7 +2768,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "2-way screw terminal, 3.5 mm: 1 = TC+, 2 = TC-"
 			(at 44.45 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -2981,148 +2779,10 @@
 				)
 			)
 		)
-		(property "MF" ""
-			(at 44.45 44.704 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Description_1" "Circuit Board Thermocouple, k Type"
-			(at 44.958 46.482 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Package" ""
-			(at 65.278 45.974 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Price" ""
-			(at 62.738 46.736 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Check_prices" ""
-			(at 44.45 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "STANDARD" ""
-			(at 46.228 51.816 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "PARTREV" ""
-			(at 44.45 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SnapEDA_Link" ""
-			(at 44.45 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MP" "PCC-SMP-V-K"
-			(at 43.688 41.148 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Availability" ""
-			(at 67.31 46.482 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" ""
-			(at 44.45 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(pin "SH1"
-			(uuid "9085018e-381f-4806-b099-2d44a440a005")
-		)
-		(pin "SH2"
-			(uuid "76300cdd-c6d4-4034-bf1b-43ac738b077c")
-		)
-		(pin "N"
+		(pin "2"
 			(uuid "e27cd91e-a267-4a1d-a366-66d4117d4956")
 		)
-		(pin "P"
+		(pin "1"
 			(uuid "157c1273-ed68-43bc-a2bc-5d1eb3b2f7cf")
 		)
 		(instances
@@ -3568,7 +3228,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:2N3904")
+		(lib_id "Transistor_BJT:MMBT3904")
 		(at 53.34 68.58 0)
 		(mirror y)
 		(unit 1)
@@ -3590,7 +3250,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2N3904"
+		(property "Value" "MMBT3904"
 			(at 58.674 72.644 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3601,7 +3261,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 48.26 70.485 0)
 			(hide yes)
 			(show_name no)
@@ -3614,7 +3274,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/2N3903-D.PDF"
+		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf"
 			(at 53.34 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3626,7 +3286,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, TO-92"
+		(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23"
 			(at 53.34 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3637,10 +3297,10 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "2"
 			(uuid "e9bad550-8520-4fd9-9353-fabfefa75d37")
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "00e176ea-e7f5-4413-813a-a617b61a6aba")
 		)
 		(pin "3"
@@ -3984,8 +3644,8 @@
 		)
 	)
 	(symbol
-		(lib_id "KMLib_Connectors:PCC-SMP-V-K_Board_Thermocouple")
-		(at 44.45 93.98 0)
+		(lib_id "Connector:Screw_Terminal_01x02")
+		(at 49.53 88.9 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3996,7 +3656,7 @@
 		(dnp no)
 		(uuid "e2f48ee6-b01a-4e66-9ffe-a81104541de0")
 		(property "Reference" "J13"
-			(at 37.592 92.456 0)
+			(at 49.53 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4005,8 +3665,8 @@
 				)
 			)
 		)
-		(property "Value" "PCC-SMP-V-K"
-			(at 44.704 85.09 0)
+		(property "Value" "TC screw terminal"
+			(at 49.53 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4015,7 +3675,7 @@
 				)
 			)
 		)
-		(property "Footprint" "KMLib_Connectors:OMEGA_PCC-SMP-V-K"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-2-3.5-H_1x02_P3.50mm_Horizontal"
 			(at 44.196 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -4038,7 +3698,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "2-way screw terminal, 3.5 mm: 1 = TC+, 2 = TC-"
 			(at 44.45 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -4049,148 +3709,10 @@
 				)
 			)
 		)
-		(property "MF" ""
-			(at 44.45 91.694 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Description_1" "Circuit Board Thermocouple, k Type"
-			(at 44.958 93.472 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Package" ""
-			(at 65.278 92.964 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Price" ""
-			(at 62.738 93.726 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Check_prices" ""
-			(at 44.45 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "STANDARD" ""
-			(at 46.228 98.806 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "PARTREV" ""
-			(at 44.45 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SnapEDA_Link" ""
-			(at 44.45 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MP" "PCC-SMP-V-K"
-			(at 43.688 88.138 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Availability" ""
-			(at 67.31 93.472 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" ""
-			(at 44.45 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(pin "SH1"
-			(uuid "f58b6ea5-786d-44ec-be8e-b5303927b8b0")
-		)
-		(pin "SH2"
-			(uuid "e6bcaa27-1f03-416d-a546-3c47e74a7e5e")
-		)
-		(pin "N"
+		(pin "2"
 			(uuid "8e6c9c1d-36d0-457b-b762-07c9d81ea7f4")
 		)
-		(pin "P"
+		(pin "1"
 			(uuid "c3f669c3-851b-4426-8e90-7ffdc30c9eab")
 		)
 		(instances
