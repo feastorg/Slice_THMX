@@ -76,9 +76,11 @@ LTC2983 its input-high level, which is 0.5 V below its own supply.
 - Built: not yet built. The silkscreen title reads "BREAD Slice /
   Thermocouple Multiplexer / SLC_THMX / G3 r2 12-2026".
 - Assembly: snap the JLC panel's rails off and sand the edge before soldering the
-  hand parts; a break-off tab sits partly in front of D1. JLC places 91 parts, all on
-  the top. The other 38 are soldered by hand: A1, D1, J1-J14, Q1-Q6, SW1-SW6 and U2 on
-  the top, and the core's C1-C4, C7, L1, R29, R30 and U1 on the back.
+  hand parts; a break-off tab sits partly in front of D1. JLC places 97 parts, all on
+  the top. The other 32 are soldered by hand: A1, D1, J1-J14, SW1-SW6 and U2 on
+  the top, and the core's C1-C4, C7, L1, R29, R30 and U1 on the back. JLC has no stock
+  of U2 (LTC2983CLX#PBF, 2026-12-23): buy it elsewhere and solder it by hand, an LQFP-48
+  with 0.5 mm pitch.
 - Tested: no bench records.
 
 ## Use
