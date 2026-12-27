@@ -5,9 +5,9 @@ description: "First power-up and first checks for the thermocouple multiplexer."
 
 # Testing
 
-The board is not built, so nothing has been measured. Values marked "calculated" are mine. `firmware/` holds
-only a placeholder: steps 3 and 6 to 11 need a small **test sketch**, which does not exist yet. It reads the
-LTC2983 (U2) and prints one line per terminal: see [Test sketch](#test-sketch).
+The board is not built, so nothing has been measured. Values marked "calculated" are mine. Steps 3 and 6 to
+11 use the **test sketch** in `firmware/`. It reads the LTC2983 (U2) and prints one line for each cold
+junction and each terminal. How to load it, and its lines, are in [Test sketch](#test-sketch).
 
 - **You need:** a bench supply with a current limit, a multimeter, an oscilloscope, a short copper wire, ice
   water, and a Loaf with an
@@ -37,9 +37,9 @@ LTC2983 (U2) and prints one line per terminal: see [Test sketch](#test-sketch).
    - The − of each terminal, 1 to 12, to GNDA: 0.95 to 1.05 kΩ. The + of each: not near 0. If the − of an
      odd terminal is open: switch A of its pair. If one is near 0: look for a bridge or a shorted diode
      there.
-3. Plug the Nano, still off the board, into USB, load the test sketch and open the monitor. It prints lines,
-   with `timeout` or fault bytes that mean nothing yet, as U2 is not connected. If it prints nothing: do not
-   fit this Nano. Either way close the monitor and unplug USB.
+3. Plug the Nano, still off the board, into USB, load the test sketch and open the monitor. It prints a line
+   about once a second, such as `status 00`. What stands in it means nothing yet, as U2 is not connected. If
+   it prints nothing: do not fit this Nano. Either way close the monitor and unplug USB.
 
 ## First power
 
@@ -65,22 +65,27 @@ LTC2983 (U2) and prints one line per terminal: see [Test sketch](#test-sketch).
 
 ## Functions
 
-6. The stop released, nothing on J3 to J14. Switch on. The sketch prints status `40`: U2 has started and
-   answers. `00`, `FF` or `80` for more than a second: check +5VA, U4 to U7 and U2's joints.
-7. The six cold junctions all have fault byte `01`, within 15 °C of the room and within 3 °C of each other.
-   One with another fault byte: check its transistor, Q1 to Q6 for terminals 1 and 2 up to 11 and 12. All
-   twelve terminals show an open thermocouple: the first digit of the fault byte is 8 or more, and the
-   reading is −999.
+6. The stop released, nothing on J3 to J14. Switch on and open the monitor. D1 is blue for a second, then
+   green. The sketch prints `status 40`: U2 has started and answers. Then the readings come, `Q1` to
+   `terminal 12`, about 5 s for a round, with `D6:1` in every line.
+   - Another status, again and again, such as `00`, `FF` or `80`, or lines with `timeout`: check +5VA, U4 to
+     U7 and U2's joints. `D6:0`: check U2's pin 37.
+   - No `status` line, but readings: the monitor opened too late. Press the Nano's reset button.
+7. The six cold junctions, `Q1` to `Q6`, all have `fault:01`, within 15 °C of the room and within 3 °C of
+   each other. One with another fault byte: check its transistor, Q1 to Q6 for terminals 1 and 2 up to
+   11 and 12. All twelve terminals show an open thermocouple: the first digit of the fault byte is 8 or
+   more, and the reading is −999.
 8. Join + and − of terminal 1 with the copper wire. Terminal 1 alone shows a temperature within 1 °C of its
-   cold junction, with fault byte `01`. The others stay open. Then the same on terminals 2 to 12, one at a
-   time. If another terminal answers: check first that switch B of its pair is open. If it is, do not use
-   the board, and open an issue. If none does: check switch C for an even terminal, and the 1 kΩ and U2's
-   pin for that channel. Take the wire off again.
+   cold junction, with `fault:01`, in the next round. The others stay open. Then the same on terminals 2 to
+   12, one at a time. If another terminal answers: check first that switch B of its pair is open. If it is,
+   do not use the board, and open an issue. If none does: check switch C for an even terminal, and the 1 kΩ
+   and U2's pin for that channel. Take the wire off again.
 
 ## E-stop
 
 9. The right end of R37 (D2) to GND reads above 4 V with the stop released, and below 0.5 V with it pressed.
-   The lines go on. The board has no outputs, so a stop only shows. If D2 does not follow: check U8 and R30.
+   The lines go on. The board has no outputs, so a stop only shows: D1 is red while the stop is pressed and
+   green when it is released. If D2 does not follow: check U8 and R30.
 
 ## At its limits
 
@@ -97,25 +102,42 @@ LTC2983 (U2) and prints one line per terminal: see [Test sketch](#test-sketch).
     the one-point check in the [README](../README.md#accuracy) corrects it. Else check that terminal. Then
     switch off and take the probe off.
 
-**A board that passes this page is still not ready for a real measurement: it has no firmware.** Do not use
-it alone to protect a heater either: a shorted probe reads the terminal's temperature, with no fault. Also
-not tested: the differential settings of the switches, probes grounded at the tip, CH19 and CH20 on J2, D1,
-INT, SYNC and the bus.
+**A board that passes this page is still not ready for a real measurement: the test sketch is all the
+firmware there is.** Do not use it alone to protect a heater either: a shorted probe reads the terminal's
+temperature, with no fault. Also not tested: the differential settings of the switches, probes grounded at
+the tip, CH19 and CH20 on J2, INT, SYNC and the bus, and D6 stuck at 1: the sketch waits for the status, not
+for D6.
 
 ## Test sketch
 
-- SPI at 1 MHz, mode 0, chip select D10. A read is 03h, two address bytes, then the data, and a write the
-  same with 02h. D9 HIGH takes U2 out of reset: then wait 300 ms, read address 000h and print it. D2 to D5
-  stay inputs with no pull-up.
-- Each channel has four bytes from 200h + 4 × (channel − 1). Cold junctions, CH3, 6, 9, 12, 15 and 18:
-  E7000000h (diode, three readings, averaging, 10 µA, ideality 1.003). Terminals: 10300000h + 400000h × the
-  cold junction's channel (type K, single-ended, open-circuit check at 10 µA). The channel of each terminal
-  is in the [README](../README.md#connections). Example, terminal 1: channel 2, cold junction 3, so
-  10F00000h goes to 204h, E7000000h to 208h, 82h starts it, and the result is at 014h.
-- For each terminal and each cold junction: write 80h + the channel to 000h, read 000h until it is 40h + the
-  channel, but for 1 s at most, then print `timeout` and go on: the sketch must never hang. Then print D6,
-  which must be 1 now, and read four bytes from 010h + 4 × (channel − 1). The first is the fault byte: `01`
-  is good. The other three, signed, divided by 1024, are the temperature in °C.
+It is in `firmware/`. Load it with the Nano on the desk, from the repo's root: `pio run -d firmware -t upload`,
+then `pio device monitor -d firmware`, 115200 baud. It takes no commands. On the board it prints the status
+once, then a line about four times a second:
+
+```text
+status 40
+Q1 CH3 D6:1 fault:01 22.50 C
+terminal 1 CH2 D6:1 fault:81 -999.00 C
+terminal 2 CH1 D6:1 fault:01 22.61 C
+```
+
+- On the desk the inputs are open, so any values are right there: only the lines have to come. Opening the
+  monitor usually resets the Nano, and U2 with it.
+- D1 is blue for a second after a reset, then red while the stop is pressed or its lead is off, else green.
+- `status` is U2's address 000h, read 0.3 s after its reset ends. Until it is `40` the sketch reads nothing
+  else and prints it once a second.
+- `Q1` to `Q6` are the cold junctions, each followed by its two terminals. `CH` is U2's channel, as in the
+  [README](../README.md#connections). `D6` is U2's INTERRUPT, 1 when a reading is finished.
+- `fault` is the first byte of the result: `01` is good, and a first digit of 8 or more is an open sensor.
+  The sheet does not say whether the second digit is then 0 or 1, so either is right.
+  The temperature is one reading. `no result` means that U2 gave neither a fault nor a valid reading.
+- `timeout` means that a reading did not end within 1 s. It takes 0.25 s. The sketch then resets U2, sets it
+  up again and goes on with the next line, so it also recovers when +5VA was away. `status 40` then comes
+  again.
+- Every terminal is set as type K, single-ended, with the open-circuit check at 10 µA. The cold junctions are
+  set as diodes with three readings, averaging, 10 µA and an ideality of 1.003.
+- It switches nothing but U2's reset and chip select, and keeps D2, D3 and D4 as inputs with no pull-up. It
+  has not run on a board.
 
 ## Results
 

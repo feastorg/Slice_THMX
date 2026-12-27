@@ -131,7 +131,10 @@ Use 1 1 0 for an insulated probe: with no tie its voltage is undefined, and
 the LTC2983 measures only from 50 mV below GNDA to 0.3 V below +5VA. In the
 0 1 0 setting the probe's own ground must stay inside that range.
 
-Firmware: none yet (`firmware/` is a placeholder).
+Firmware: only a bench test sketch, a PlatformIO project in `firmware/`. It reads the six
+cold junctions and the twelve terminals in turn, as single-ended type K, and prints each
+temperature with its fault byte, for the steps of [docs/testing.md](docs/testing.md). It
+has no calibration. It has not run on hardware.
 
 **D2 is the stack's e-stop.** Never make it an output and never switch its pull-up on: U8 keeps
 such a sketch from holding the other Slices at run, but this Slice would no longer see a stop.
